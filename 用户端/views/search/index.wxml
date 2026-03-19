@@ -1,0 +1,28 @@
+<view class="search" wx:if="{{!club_id}}">
+  <van-search placeholder="请输入关键字" use-action-slot model:value="{{value}}" shape="round" bind:clear="getList" bind:search="getList">
+    <view slot="action" bind:tap="getList" style="margin:0 20rpx;">
+      搜索
+    </view>
+  </van-search>
+</view>
+<view class="box">
+  <view class="list" wx:for="{{activityData}}" wx:key="index" bind:tap="jumpActivityDetails" data-id="{{item.id}}">
+    <image src="{{globalData.URL+item.picture}}" class="img" mode="" />
+    <view class="right">
+      <view class="name el">{{item.name}}</view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="shijian" />
+        <view class="txt">{{item.time}}</view>
+      </view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="didian" />
+        <view class="txt">{{item.address}}</view>
+      </view>
+      <view class="bj">
+        <van-icon name="user-circle-o" />
+        <view class="txt">{{item.apply_count }}人报名</view>
+      </view>
+    </view>
+  </view>
+</view>
+<van-empty wx:if="{{activityData.length==0}}" description="暂无活动" />

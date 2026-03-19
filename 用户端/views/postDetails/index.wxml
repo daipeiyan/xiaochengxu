@@ -1,0 +1,90 @@
+<wxs module="tools" src="./index.wxs"></wxs>
+<block wx:if="{{postData.legth!=0}}">
+  <view wx:for="{{postData}}" wx:key="id" class="big-box">
+    <view class="user">
+      <image src="{{globalData.URL}}{{item.picture}}" class="picture" />
+      <view class="right">
+        <view class="name">
+          <text>{{item.nickname}}</text>
+          <view class="message" bind:tap="goChat" data-receiver_id="{{item.user_id}}">私信</view>
+        </view>
+        <view class="date">{{item.created}}</view>
+      </view>
+    </view>
+    <view class="box" wx:if="{{item.file}}">
+      <swiper class="swiper" indicator-dots="true" indicator-color="#fff" indicator-active-color="var(--color)" duration="1000" circular="true" easing-function="easeInOutCubic">
+        <swiper-item style="display: flex;justify-content: center;" wx:for="{{tools.fileSplit(item.file)}}" wx:for-item="it" wx:key="index">
+          <image src="{{globalData.URL}}{{it}}" bindtap="pre" data-src="{{globalData.URL}}{{it}}" data-files="{{item.file}}" class="com" mode="heightFix" />
+        </swiper-item>
+      </swiper>
+    </view>
+    <view class="detail">
+      <view class="content" bindtap="goTeaDetail" data-id="{{item.id}}">
+        {{item.content}}
+      </view>
+    </view>
+    <!-- 评论列表 -->
+    <view class="comment">
+      <view wx:for="{{commentData}}" wx:key="id" style="margin:24rpx 0">
+        <view class="user">
+          <image src="{{globalData.URL}}{{item.picture}}" class="picture" />
+          <view class="right">
+            <view class="name">{{item.nickname}}
+              <view class="message" bind:tap="goChat" data-receiver_id="{{item.user_id}}">私信</view>
+            </view>
+            <view class="date">{{item.created}}</view>
+          </view>
+        </view>
+        <view class="com-box">
+          <view style="font-size:28rpx" data-item="{{item}}" data-num="1" bindtap="showPop" bind:longpress="onLongPress">
+            {{item.content}}
+          </view>
+          <view class="sub-box" wx:for="{{item.sub_comments}}" wx:for-item="it" wx:key="id">
+            <view class="user">
+              <image src="{{globalData.URL}}{{it.picture}}" class="picture" />
+              <view class="right">
+                <view class="name">
+                  <text>{{it.nickname}}</text>
+                  <view class="message" bind:tap="goChat" data-receiver_id="{{it.user_id}}">私信</view>
+                  回复
+                  <text>{{it.target.nickname}}</text>
+                  <view class="message" bind:tap="goChat" data-receiver_id="{{it.target.id}}">私信</view>
+                </view>
+                <view class="date">{{it.created}}</view>
+              </view>
+            </view>
+            <view style="font-size:28rpx; margin-left: 108rpx;" bindtap="showPop" data-item="{{it}}" data-num="2" bind:longpress="onLongPress">
+              {{it.content}}
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="bottom">
+      <van-button round bindtap="showPop" size="small" custom-class="btn">
+        说点什么...
+      </van-button>
+      <view class="num">
+        <van-icon name="chat-o" size="44rpx" />
+        <text style="font-size:30rpx">{{item.comment_num}}</text>
+      </view>
+      <view class="num">
+        <van-icon name="eye-o" size="44rpx" />
+        <text style="font-size:30rpx">{{item.num}}</text>
+      </view>
+      <view class="num">
+        <van-icon wx:if="{{isLove}}" bind:tap="submitLove" data-id="{{item.id}}" name="good-job" size="44rpx" color="red" />
+        <van-icon wx:else bind:tap="submitLove" data-id="{{item.id}}" name="good-job-o" size="44rpx" />
+        <text style="font-size:30rpx">{{item.love}}</text>
+      </view>
+    </view>
+    <!-- 发布评论输入框 -->
+    <van-popup show="{{ show }}" position="bottom" round custom-style="height: 350rpx;" bind:close="onClose">
+      <van-field custom-class="inp" model:value="{{ content }}" type="textarea" focus="{{true}}" placeholder="{{place}}" fixed="{{true}}" autosize maxlength="140">
+        <van-button slot="button" disabled="{{content==''}}" round size="small" type="primary" bindtap="submit" custom-class="add-btn">
+          发布
+        </van-button>
+      </van-field>
+    </van-popup>
+  </view>
+</block>

@@ -1,0 +1,18 @@
+<view class="search">
+  <van-search placeholder="请输入关键字" use-action-slot model:value="{{value}}" shape="round" bind:clear="getList">
+    <view slot="action" bind:tap="getList" style="margin:0 20rpx;">
+      搜索
+    </view>
+  </van-search>
+</view>
+<view class="box">
+  <view class="list" wx:for="{{newsData}}" wx:key="index" bind:tap="jumpNewsDetails" data-id="{{item.id}}">
+    <image src="{{globalData.URL+item.picture}}" class="img" mode="" />
+    <view class="right">
+      <view class="name els">{{item.name}}</view>
+      <view class="com">
+        <view class="txt">{{item.created}}</view>
+      </view>
+    </view>
+  </view>
+</view>

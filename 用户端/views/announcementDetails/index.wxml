@@ -1,0 +1,8 @@
+<view class="box" wx:for="{{announcementData}}" wx:key="index">
+  <view class="name">{{item.name}}</view>
+  <view class="date">{{item.created}}</view>
+  <view class="line"></view>
+  <view class="content">
+    <rich-text nodes="{{item.details}}"></rich-text>
+  </view>
+</view>

@@ -1,0 +1,14 @@
+<wxs module="tool" src="./index.wxs"></wxs>
+<view class="box">
+  <view class="list" wx:for="{{listData}}" wx:key="index" bind:tap="goChat" data-item="{{item}}">
+    <image src="{{globalData.URL}}{{item.msg.picture}}" mode="" class="avatar" />
+    <view class="right">
+      <view class="top">
+        <view class="nickname">{{item.msg.nickname}}</view>
+        <view class="time">{{tool.chatDateFormat( item.last_send_time)}}</view>
+      </view>
+      <view class="content">{{item.last_content}}</view>
+    </view>
+  </view>
+  <van-empty wx:if="{{listData.length==0}}" description="暂无消息" style="margin: 0 auto;" />
+</view>

@@ -1,0 +1,58 @@
+page {
+  background: #fff;
+}
+.welcome {
+  width: 100%;
+  height: 400rpx;
+  font-size: 36rpx;
+  padding-left: 58rpx;
+  padding-top: 100rpx;
+  background-size: 100% 100%;
+}
+.welcome .txt1 {
+  font-weight: 700;
+  margin-top: 50rpx;
+}
+.welcome .txt2 {
+  font-size: 30rpx;
+  margin-top: 12rpx;
+}
+.login-box {
+  box-sizing: border-box;
+  width: 100%;
+  height: 600rpx;
+  border-radius: 40rpx;
+  margin-top: -120rpx;
+  background-color: white;
+  padding: 0 58rpx;
+  padding-top: 60rpx;
+}
+.login-box .com {
+  margin-bottom: 40rpx;
+}
+.login-box .com .label {
+  font-weight: 700;
+  font-size: 32rpx;
+  margin-bottom: 12rpx;
+  color: #282828;
+}
+.login-box .com .inp {
+  background: rgba(211, 231, 255, 0.3);
+  border-radius: 20rpx;
+  border: none;
+  margin-top: 20rpx;
+  padding: 24rpx 20rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+.login-box .btn {
+  margin-top: 100rpx;
+  height: 80rpx;
+  background: linear-gradient(90deg, #3AA6B9 0%, #6DC5D1 100%);
+  border-radius: 16rpx;
+  border: none;
+  width: 100%;
+  color: #fff;
+  font-size: 32rpx;
+}

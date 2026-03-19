@@ -1,0 +1,6 @@
+{
+    "navigationBarTitleText": "发布圈子",
+    "usingComponents": {
+      "van-uploader": "@vant/weapp/uploader/index"
+    }
+}

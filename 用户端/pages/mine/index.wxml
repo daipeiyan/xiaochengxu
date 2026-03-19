@@ -1,0 +1,48 @@
+<view class="top-box">
+  <view class="user" wx:if="{{!userInfo.id}}">
+    <image src="../../assets/logo-1.png" class="avatar" />
+    <view class="right">
+      <van-button custom-class="btn1" bind:tap="login" type="primary" round size="small">登录</van-button>
+    </view>
+
+  </view>
+  <view class="user" wx:else>
+    <image src="{{globalData.URL+userInfo.picture}}" class="avatar" />
+    <view class="right">
+      <view class="nickname">{{userInfo.nickname}}</view>
+      <view class="username">{{userInfo.username}}</view>
+    </view>
+    <view class="btn point">{{point}}积分</view>
+  </view>
+</view>
+<view class="box1">
+  <view class="list" wx:for="{{boxData}}" wx:key="index" bind:tap="jump" data-num="{{index}}">
+    <view class="img-box" style="background: {{item.bk}}">
+      <van-icon class="iconfont" size="60rpx" class-prefix="icon" name="{{ item.src }}" />
+    </view>
+    <view class="txt">{{ item.txt }}</view>
+  </view>
+</view>
+<view class="big-box">
+  <view class="top">
+    <view class="name">
+      <view class="line"></view>
+      最新动态
+    </view>
+    <view class="txt" bind:tap="jumpMore">
+      查看更多
+    </view>
+  </view>
+  <view class="box">
+    <view class="list" wx:for="{{newsData}}" wx:key="index" bind:tap="jumpNewsDetails" data-id="{{item.id}}">
+      <image src="{{globalData.URL+item.picture}}" class="img" mode="" />
+      <view class="right">
+        <view class="name els">{{item.name}}</view>
+        <view class="com">
+          <view class="txt">{{item.created}}</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
+<van-dialog id="van-dialog" />

@@ -1,0 +1,37 @@
+page .box {
+  border-top: 1px solid #f1eeee;
+}
+page .list {
+  display: flex;
+  gap: 20rpx;
+  padding: 20rpx;
+  background-color: #fff;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+page .list .avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+}
+page .list .right {
+  width: calc(100% - 160rpx);
+}
+page .list .right .top {
+  display: flex;
+  justify-content: space-between;
+}
+page .list .right .top .nickname {
+  font-weight: 700;
+  font-size: 30rpx;
+}
+page .list .right .top .time {
+  color: #999;
+  font-size: 26rpx;
+}
+page .list .right .content {
+  color: #333;
+  margin-top: 10rpx;
+  font-size: 28rpx;
+}

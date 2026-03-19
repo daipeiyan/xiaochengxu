@@ -1,0 +1,57 @@
+page {
+  background: #fff;
+}
+.box {
+  margin: 20rpx;
+}
+.box .list {
+  padding: 20rpx;
+}
+.box .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.box .top .name {
+  font-weight: 700;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  gap: 15rpx;
+}
+.box .top .name .line {
+  border-radius: 10rpx;
+  width: 8rpx;
+  height: 40rpx;
+  background: linear-gradient(#6DC5D1, #3AA6B9) no-repeat;
+}
+.box .inp {
+  background: rgba(211, 231, 255, 0.3);
+  border-radius: 10rpx;
+  padding: 10rpx 20rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+.box .van-uploader__upload {
+  background: rgba(211, 231, 255, 0.3);
+  border-radius: 10rpx;
+}
+.box .van-uploader__preview-image {
+  border-radius: 10rpx;
+}
+.bottom {
+  width: 100%;
+  position: fixed;
+  bottom: 50rpx;
+}
+.bottom .btn {
+  width: 710rpx;
+  height: 70rpx;
+  background: linear-gradient(90deg, #3AA6B9 0%, #6DC5D1 100%);
+  border-radius: 16rpx;
+  border: none;
+  color: #fff;
+  font-size: 32rpx;
+}

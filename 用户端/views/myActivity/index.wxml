@@ -1,0 +1,27 @@
+<view class="box">
+  <view class="list" wx:for="{{applyData}}" wx:key="index" bind:tap="jumpActivityDetails" data-id="{{item.activity_id}}">
+    <image src="{{globalData.URL+item.picture}}" class="img" mode="" />
+    <view class="right">
+      <view class="name el">{{item.activity_name}}</view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="shijian" />
+        <view class="txt">{{item.time}}</view>
+      </view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="didian" />
+        <view class="txt">{{item.address}}</view>
+      </view>
+      <view class="com" wx:if="{{item.reason}}">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="a-1" />
+        <view class="txt">{{item.reason}}</view>
+      </view>
+      <view class="bj">
+        <view class="txt" wx:if="{{item.status==1}}">审核中</view>
+        <view class="txt" wx:if="{{item.status==2}}">审核通过</view>
+        <view class="txt" wx:if="{{item.status==3}}">审核拒绝</view>
+        <view class="txt" wx:if="{{item.join==2&&item.status==2}}">+{{item.point}}</view>
+      </view>
+    </view>
+  </view>
+  <van-empty wx:if="{{applyData.length==0}}" description="暂无活动" />
+</view>

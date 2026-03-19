@@ -1,0 +1,16 @@
+<view class="box">
+  <view class="list" wx:for="{{announcementData}}" wx:key="index" bind:tap="jumpAnnouncementDetails" data-id="{{item.id}}">
+    <view class="img-box">
+      <image src="../../assets/logo-1.png" mode="" class="img" />
+    </view>
+    <view class="right">
+      <view class="top">
+        <view class="name el">{{item.name}}</view>
+        <view class="date">{{item.created}}</view>
+      </view>
+      <view class="content el">
+        {{item.details}}
+      </view>
+    </view>
+  </view>
+</view>

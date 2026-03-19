@@ -1,0 +1,38 @@
+<wxs module="tools" src="./index.wxs"></wxs>
+<view class="search">
+  <van-search placeholder="请输入关键字" use-action-slot model:value="{{value}}" shape="round"  bind:clear="getList">
+    <view slot="action" bind:tap="getList" style="margin:0 20rpx;">
+      搜索
+    </view>
+  </van-search>
+</view>
+<view wx:if="{{postData.legth!=0}}" style="padding: 20rpx;">
+  <scroll-view type="custom" scroll-y style="box-sizing:border-box;">
+    <grid-view type="masonry" main-axis-gap="{{10}}" cross-axis-gap="{{10}}">
+      <view wx:for="{{postData}}" wx:key="id" class="big-box" bindtap="goPostDetail" data-id="{{item.id}}">
+        <view class="detail">
+          <view wx:for="{{tools.fileSplit(item.file)}}" wx:for-item="it" wx:key="index" class="file">
+            <image src="{{globalData.URL}}{{it}}" data-src="{{globalData.URL}}{{it}}" data-files="{{item.file}}" mode="widthFix" class="com" />
+          </view>
+          <view class="content el">
+            {{item.content}}
+          </view>
+        </view>
+        <view class="user">
+          <view class="left">
+            <image src="{{globalData.URL}}{{item.picture}}" class="picture" />
+            <view class="name">{{item.nickname}}</view>
+          </view>
+          <view class="right">
+            <van-icon name="good-job-o" size="30rpx" />
+            <text style="margin-left:2rpx;">{{item.love}}</text>
+          </view>
+        </view>
+      </view>
+    </grid-view>
+  </scroll-view>
+</view>
+<van-empty wx:if="{{postData.length==0}}" description="暂无数据" />
+<view class="add" bindtap="add">
+  <image class="" src="../../assets/icon/add.png" />
+</view>

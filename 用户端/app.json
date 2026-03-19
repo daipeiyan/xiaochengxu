@@ -1,0 +1,92 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/club/index",
+    "pages/post/index",
+    "pages/mine/index",
+    "views/clubDetails/index",
+    "views/activityDetails/index",
+    "views/login/index",
+    "views/myData/index",
+    "views/news/index",
+    "views/newsDetails/index",
+    "views/announcement/index",
+    "views/announcementDetails/index",
+    "views/postDetails/index",
+    "views/addPost/index",
+    "views/myPost/index",
+    "views/addFeedback/index",
+    "views/myFeedback/index",
+    "views/myActivity/index",
+    "views/chat/index",
+    "views/chatList/index",
+    "views/search/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "社团小程序",
+    "navigationBarTextStyle": "black",
+    "navigationStyle": "default"
+  },
+  "tabBar": {
+    "color": "#515151",
+    "selectedColor": "#3AA6B9",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "./assets/icon/home.png",
+        "selectedIconPath": "./assets/icon/homes.png"
+      },
+      {
+        "pagePath": "pages/club/index",
+        "text": "部门",
+        "iconPath": "./assets/icon/club.png",
+        "selectedIconPath": "./assets/icon/clubs.png"
+      },
+      {
+        "pagePath": "pages/post/index",
+        "text": "圈子",
+        "iconPath": "./assets/icon/post.png",
+        "selectedIconPath": "./assets/icon/posts.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "./assets/icon/mine.png",
+        "selectedIconPath": "./assets/icon/mines.png"
+      }
+    ]
+  },
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {
+    "van-button": "@vant/weapp/button/index",
+    "van-notice-bar": "@vant/weapp/notice-bar/index",
+    "van-grid": "@vant/weapp/grid/index",
+    "van-grid-item": "@vant/weapp/grid-item/index",
+    "van-icon": "@vant/weapp/icon/index",
+    "van-tab": "@vant/weapp/tab/index",
+    "van-tabs": "@vant/weapp/tabs/index",
+    "van-search": "@vant/weapp/search/index",
+    "van-tag": "@vant/weapp/tag/index",
+    "van-popup": "@vant/weapp/popup/index",
+    "van-divider": "@vant/weapp/divider/index",
+    "van-field": "@vant/weapp/field/index",
+    "van-empty": "@vant/weapp/empty/index",
+    "van-checkbox": "@vant/weapp/checkbox/index",
+    "van-checkbox-group": "@vant/weapp/checkbox-group/index",
+    "van-stepper": "@vant/weapp/stepper/index",
+    "van-card": "@vant/weapp/card/index",
+    "van-submit-bar": "@vant/weapp/submit-bar/index",
+    "van-rate": "@vant/weapp/rate/index",
+    "van-goods-action": "@vant/weapp/goods-action/index",
+    "van-goods-action-icon": "@vant/weapp/goods-action-icon/index",
+    "van-goods-action-button": "@vant/weapp/goods-action-button/index",
+    "van-dialog": "@vant/weapp/dialog/index",
+    "van-count-down": "@vant/weapp/count-down/index",
+    "van-calendar": "@vant/weapp/calendar/index"
+  }
+}

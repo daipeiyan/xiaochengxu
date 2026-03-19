@@ -1,0 +1,254 @@
+page {
+  padding-bottom: 24rpx;
+}
+
+.banner {
+  margin-top: 12rpx;
+  padding: 0 20rpx;
+  border-radius: 10rpx;
+  margin-bottom: 12rpx;
+
+  .swiper {
+    width: 100%;
+    border-radius: 10rpx;
+    overflow: hidden;
+
+    .img {
+      width: 100%;
+      border-radius: 10rpx;
+      height: 350rpx;
+    }
+  }
+}
+
+.nav-box {
+  margin: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 10rpx;
+  padding: 20rpx 30rpx;
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .img-box {
+      background: var(--color1);
+      border-radius: 50%;
+      padding: 20rpx;
+      color: #fff;
+    }
+
+    .txt {
+      font-size: 28rpx;
+      // color: #2c2c2c;
+      margin-top: 10rpx;
+    }
+  }
+}
+
+.big-box {
+  background-color: #fff;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  margin: 20rpx;
+
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    .name {
+      font-weight: 700;
+      font-size: 28rpx;
+      display: flex;
+      align-items: center;
+      gap: 15rpx;
+
+      .line {
+        border-radius: 10rpx;
+        width: 10rpx;
+        height: 44rpx;
+        background: linear-gradient(#6DC5D1, #3AA6B9) no-repeat;
+      }
+    }
+
+    .txt {
+      color: #1c1d21;
+      font-size: 26rpx;
+    }
+  }
+
+  .box {
+    display: flex;
+    flex-direction: column;
+    gap: 20rpx;
+    margin-top: 20rpx;
+
+    .list {
+      width: 100%;
+      border-radius: 10rpx;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      gap: 20rpx;
+
+      .img {
+        width: 250rpx;
+        height: 150rpx;
+        border-radius: 10rpx;
+      }
+
+      .right {
+        width: 400rpx;
+        padding: 10rpx 0;
+        display: flex;
+        gap: 14rpx;
+        flex-direction: column;
+      }
+
+      .name {
+        font-size: 28rpx;
+        font-weight: 700;
+      }
+
+      .com {
+        display: flex;
+        font-size: 24rpx;
+        color: #2c2c2c;
+
+        .txt {
+          margin-left: 4rpx;
+        }
+      }
+
+      .bj {
+        display: flex;
+        align-items: center;
+        gap: 10rpx;
+        position: absolute;
+        left: 0;
+        top: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        font-size: 24rpx;
+        color: #fff;
+        padding: 10rpx;
+        border-bottom-right-radius: 20rpx;
+      }
+    }
+  }
+
+  .box1 {
+    display: flex;
+    gap: 20rpx;
+    margin-top: 20rpx;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    .list {
+      width: 320rpx;
+      height: 150rpx;
+      background-color: yellow;
+      border-radius: 10rpx;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20rpx;
+
+      .img {
+        width: 100rpx;
+        height: 100rpx;
+        border-radius: 50%;
+      }
+
+      .name {
+        font-size: 28rpx;
+        font-weight: 700;
+        color: #fff;
+        text-align: center;
+        width: 150rpx;
+      }
+    }
+  }
+}
+
+.recommend-popup {
+  padding: 60rpx 40rpx;
+  box-sizing: border-box;
+  width: 620rpx;
+  position: relative;
+  padding-top: 50rpx;
+
+  .title {
+    font-weight: bold;
+    font-size: 30rpx;
+    text-align: center;
+    margin-bottom: 30rpx;
+  }
+
+  .list-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20rpx;
+
+    .list {
+      display: flex;
+      gap: 20rpx;
+      box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.05);
+      border-radius: 32rpx;
+      padding: 30rpx 20rpx;
+
+      .pic {
+        width: 200rpx;
+        height: 100rpx;
+        border-radius: 20rpx;
+      }
+
+      .name-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10rpx;
+
+        .name {
+          font-size: 30rpx;
+          color: #1F2937;
+          font-weight: 550;
+        }
+
+        .btn {
+          background: #3AA6B9;
+          font-size: 24rpx;
+          color: #fff;
+          width: fit-content;
+          padding: 6rpx 20rpx;
+          border-radius: 40rpx;
+        }
+      }
+    }
+  }
+
+  .close {
+    background-color: #F0363A;
+    border-radius: 50%;
+    color: #fff;
+    position: absolute;
+    right: 10rpx;
+    top: -20rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8rpx;
+  }
+
+  .no-tip {
+    font-size: 26rpx;
+    color: rgb(240, 236, 236);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -50rpx;
+  }
+}

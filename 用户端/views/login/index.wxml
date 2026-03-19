@@ -1,0 +1,22 @@
+<view class="welcome" style="background-image: url('{{globalData.URL}}/public/wxAssets/login/bg.png')">
+  <view class="txt1">您好，</view>
+  <view class="txt2">欢迎登录~</view>
+</view>
+<view class="login-box">
+  <view class="com">
+    <view class="label">账号</view>
+    <van-field custom-class="inp" placeholder="请输入学号" model:value="{{ username }}" >
+      <view slot="left-icon" >
+        <van-icon class="iconfont" size="36rpx" color="#000" class-prefix="icon" name="user" />
+      </view>
+    </van-field>
+  </view>
+  <view class="com">
+    <view class="label">密码</view>
+    <van-field custom-class="inp" placeholder="请输入密码" type="password" :password="true" model:value="{{ password }}" >
+      <view slot="left-icon">
+        <van-icon class="iconfont" size="36rpx" color="#000" class-prefix="icon" name="mima" />
+      </view></van-field>
+  </view>
+  <van-button custom-class="btn" loading="{{loading}}" bind:tap="login" >登录</van-button>
+</view>

@@ -1,0 +1,58 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+  margin: 20rpx;
+
+  .list {
+    width: 100%;
+    border-radius: 10rpx;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    gap: 20rpx;
+    background-color: #fff;
+
+    .img {
+      width: 250rpx;
+      height: 150rpx;
+      border-radius: 10rpx;
+    }
+
+    .right {
+      padding: 10rpx 0;
+      display: flex;
+      gap: 14rpx;
+      flex-direction: column;
+    }
+
+    .name {
+      font-size: 28rpx;
+      font-weight: 700;
+    }
+
+    .com {
+      display: flex;
+      font-size: 24rpx;
+      color: #2c2c2c;
+
+      .txt {
+        margin-left: 4rpx;
+      }
+    }
+
+    .bj {
+      display: flex;
+      align-items: center;
+      gap: 10rpx;
+      position: absolute;
+      left: 0;
+      top: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      font-size: 24rpx;
+      color: #fff;
+      padding: 10rpx;
+      border-bottom-right-radius: 20rpx;
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<wxs module="tool" src="./index.wxs"></wxs>
+<view class="box">
+  <scroll-view scroll-y="true" scroll-into-view="{{bottomViewId}}" style="max-height:{{viewHeight}}px">
+    <view class="temp" wx:for="{{messageData}}" wx:key="index">
+      <view class="list" wx:if="{{item.sender_id!=sender_id}}" id="item{{index}}">
+        <image src="{{globalData.URL}}{{r_msg.picture}}" mode="" class="avatar" />
+        <view class="right">
+          <view class="top">
+            <view class="time">{{tool.chatDateFormat( item.send_time)}}</view>
+          </view>
+          <view class="content">{{item.content}}</view>
+        </view>
+      </view>
+      <view class="list-right" wx:else id="item{{index}}">
+        <view class="right">
+          <view class="top">
+            <view class="time">{{tool.chatDateFormat( item.send_time)}}</view>
+          </view>
+          <view class="content">{{item.content}}</view>
+        </view>
+        <image src="{{globalData.URL}}{{s_msg.picture}}" mode="" class="avatar" />
+      </view>
+    </view>
+  </scroll-view>
+</view>
+<view class="bottom">
+  <van-field model:value="{{ content }}" type="textarea" cursor-spacing="20" show-confirm-bar="{{false}}" placeholder="" autosize custom-class="inp" input-class="test" adjust-position="{{true}}" bind:keyboardheightchange="scrollToInput" id="input">
+  </van-field>
+  <van-button color="#3AA6B9" disabled="{{content==''}}" catch:tap="sendMsg" custom-class="send-btn">
+    发送
+  </van-button>
+</view>

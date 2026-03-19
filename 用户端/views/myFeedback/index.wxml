@@ -1,0 +1,8 @@
+<view class="box1">
+  <view class="list" wx:for="{{feedbackData}}" wx:key="index">
+    <view class="label">反馈内容：<text class="txt">{{item.content}}</text></view>
+    <view class="label">回复内容：<text class="txt">{{item.reply?item.reply:'暂无回复'}}</text></view>
+    <van-divider />
+  </view>
+  <van-empty wx:if="{{feedbackData.length==0}}" description="暂无反馈" />
+</view>

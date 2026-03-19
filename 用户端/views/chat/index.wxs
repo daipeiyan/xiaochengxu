@@ -1,0 +1,23 @@
+var chatDateFormat = function (date) {
+  var now = getDate();
+  var inputDate = getDate(date);
+  var isToday = now.toDateString() === inputDate.toDateString();
+  var isThisYear = now.getFullYear() === inputDate.getFullYear();
+  if (isToday) {
+    var hours = inputDate.getHours();
+    var minutes = inputDate.getMinutes().toString();
+    if (minutes.length === 1) {
+      minutes = '0' + minutes;
+    }
+    return hours + ':' + minutes;
+  } else if (isThisYear) {
+    return inputDate.getMonth() + 1 + '月' + inputDate.getDate() + '日';
+  } else {
+    return inputDate.getFullYear() + '年' + (inputDate.getMonth() + 1) + '月' + inputDate.getDate() + '日';
+  }
+};
+
+
+module.exports = {
+  chatDateFormat: chatDateFormat
+}

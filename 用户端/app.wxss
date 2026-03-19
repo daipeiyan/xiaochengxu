@@ -1,0 +1,27 @@
+@import './assets/iconfont/iconfont.wxss';
+
+page {
+  --color: #3AA6B9;
+  --color1: #6DC5D1;
+  background: #f8f9fd;
+  box-sizing: border-box;
+}
+
+.el {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.els {
+  display: -webkit-box;
+  word-break: break-all;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.van-tabs__line {
+  background-color: #f6465b !important;
+}

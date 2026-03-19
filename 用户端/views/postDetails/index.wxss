@@ -1,0 +1,132 @@
+page {
+  background-color: #fff;
+  padding-bottom: 24rpx;
+}
+.big-box {
+  background-color: #fff;
+}
+.user {
+  margin: 24rpx 24rpx;
+  display: flex;
+  align-items: center;
+}
+.user .picture {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+}
+.user .right {
+  vertical-align: top;
+  margin-left: 24rpx;
+}
+.user .right .name {
+  font-size: 30rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+.user .right .name .message {
+  display: inline-block;
+  background: #E6F7FF;
+  color: #3AA6B9;
+  border-radius: 40rpx;
+  padding: 6rpx 24rpx;
+  font-size: 24rpx;
+  font-weight: 500;
+}
+.user .right .date {
+  font-size: 28rpx;
+  margin-top: 12rpx;
+  color: #696868;
+}
+.swiper {
+  height: 300rpx;
+  width: 100%;
+  border-radius: 10rpx;
+}
+.swiper .com {
+  height: 300rpx;
+  object-fit: contain;
+}
+.detail {
+  margin: 24rpx 24rpx;
+}
+.detail .content {
+  font-size: 32rpx;
+  line-height: 50rpx;
+}
+.comment {
+  padding-bottom: 152rpx;
+  background-color: #fff;
+}
+.comment .user {
+  margin: 12rpx 24rpx;
+}
+.comment .picture {
+  width: 60rpx;
+  height: 60rpx;
+  background: #fff;
+}
+.comment .right {
+  color: #696868;
+}
+.comment .right .name {
+  font-size: 24rpx;
+}
+.comment .right .date {
+  font-size: 20rpx;
+}
+.comment .com-box {
+  margin-left: 108rpx;
+}
+.comment .com-box .sub-box {
+  margin-top: 10rpx;
+  border-radius: 10rpx;
+  background-color: #f4f6f8;
+  margin-right: 24rpx;
+  padding: 10rpx 0;
+}
+.comment .com-box .sub-box .user {
+  background-color: #f4f6f8;
+}
+.bottom {
+  width: 100%;
+  position: fixed;
+  bottom: 30rpx;
+  font-size: 36rpx;
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx;
+  box-sizing: border-box;
+  border-top: 1px solid #f3f1f1;
+}
+.bottom .btn {
+  background: #f3f1f1;
+  justify-content: left;
+  width: 430rpx;
+}
+.bottom .num {
+  margin-left: 20rpx;
+  display: flex;
+  align-items: center;
+  width: 100rpx;
+}
+.van-popup .add-btn {
+  color: #fff;
+  text-align: center;
+  font-size: 26rpx;
+  font-weight: 700;
+  background: linear-gradient(90deg, #3AA6B9 0%, #6DC5D1 100%);
+  height: 50rpx;
+}
+.van-popup .inp {
+  box-sizing: border-box;
+  background: rgba(211, 231, 255, 0.3);
+  border: none;
+  margin: 20rpx;
+  border-radius: 20rpx;
+  width: auto;
+  margin-top: 20rpx;
+  padding: 10rpx 20rpx;
+  position: relative;
+}

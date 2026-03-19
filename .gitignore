@@ -1,0 +1,19 @@
+# Node
+node_modules/
+miniprogram_npm/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# 小程序
+project.private.config.json
+
+# 构建文件
+dist/
+
+# 系统文件
+.DS_Store

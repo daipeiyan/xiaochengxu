@@ -1,0 +1,100 @@
+.big-box {
+  margin: 30rpx 0;
+  padding: 0 20rpx;
+}
+.big-box .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.big-box .top .name {
+  font-weight: 700;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  gap: 15rpx;
+  width: 100%;
+}
+.big-box .top .name .line {
+  border-radius: 10rpx;
+  width: 8rpx;
+  height: 40rpx;
+  background: linear-gradient(#6DC5D1, #3AA6B9) no-repeat;
+}
+.big-box .com {
+  display: flex;
+  font-size: 28rpx;
+  color: #2c2c2c;
+  margin: 20rpx;
+}
+.big-box .com .txt {
+  margin-left: 4rpx;
+}
+.user {
+  margin: 24rpx 24rpx;
+  display: flex;
+  align-items: center;
+}
+.user .picture {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+}
+.user .right {
+  vertical-align: top;
+  margin-left: 24rpx;
+}
+.user .right .name {
+  font-size: 30rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+.user .right .name .message {
+  display: inline-block;
+  background: #E6F7FF;
+  color: #3AA6B9;
+  border-radius: 40rpx;
+  padding: 6rpx 24rpx;
+  font-size: 24rpx;
+  font-weight: 500;
+}
+.user .right .date {
+  font-size: 28rpx;
+  margin-top: 12rpx;
+  color: #696868;
+}
+.comment {
+  padding-bottom: 152rpx;
+  background-color: #fff;
+}
+.comment .user {
+  margin: 12rpx 24rpx;
+}
+.comment .picture {
+  width: 60rpx;
+  height: 60rpx;
+  background: #fff;
+}
+.comment .right {
+  color: #696868;
+}
+.comment .right .name {
+  font-size: 24rpx;
+}
+.comment .right .date {
+  font-size: 20rpx;
+}
+.comment .com-box {
+  margin-left: 108rpx;
+}
+.comment .com-box .sub-box {
+  margin-top: 10rpx;
+  border-radius: 10rpx;
+  background-color: #f4f6f8;
+  margin-right: 24rpx;
+  padding: 10rpx 0;
+}
+.comment .com-box .sub-box .user {
+  background-color: #f4f6f8;
+}

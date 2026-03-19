@@ -1,0 +1,26 @@
+<block wx:for="{{clubData}}" wx:key="index">
+  <view class="top-box">
+    <image src="{{globalData.URL+item.picture}}" class="img" />
+    <view class="right">
+      <view class="name">{{item.name}}</view>
+      <view class="college">{{item.college_category_name}}</view>
+    </view>
+    <view class="bj">
+      <view class="txt">{{item.club_category_name}}</view>
+    </view>
+  </view>
+  <view class="big-box">
+    <view class="top">
+      <view class="name">
+        <view class="line"></view>
+        社团介绍
+      </view>
+      <van-button wx:if="{{status==1}}" custom-class="btn" type="primary" round size="mini">已申请审核中</van-button>
+      <van-button wx:if="{{status==2}}" custom-class="btn" type="primary" round size="mini">已加入该社团</van-button>
+      <van-button wx:if="{{status==0||status==3}}" custom-class="btn" type="primary" round size="mini" bind:tap="handAdd">申请加入社团</van-button>
+    </view>
+    <view class="content" style="height: {{contentHeight}}px;">
+      <rich-text nodes="{{item.introduce}}"></rich-text>
+    </view>
+  </view>
+</block>

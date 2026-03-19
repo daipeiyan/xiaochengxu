@@ -1,0 +1,69 @@
+<view class="search">
+  <van-search placeholder="搜索" use-action-slot shape="round" readonly bind:tap="jump" data-num="{{4}}">
+    <view slot="action" style="margin:0 20rpx;">
+      搜索
+    </view>
+  </van-search>
+</view>
+<view class="banner">
+  <swiper class="swiper" style="height:350rpx" indicator-dots="true" indicator-color="#fff" indicator-active-color="var(--color)" autoplay="true" interval="3000" duration="1000" circular="true" easing-function="easeInOutCubic" indicator-type="expand">
+    <swiper-item wx:for="{{carouselData}}" wx:key="index">
+      <image src="{{globalData.URL+item.picture}}" class="img" mode="" />
+    </swiper-item>
+  </swiper>
+</view>
+<view class="nav-box">
+  <view class="list" wx:for="{{boxData}}" wx:key="index" bind:tap="jump" data-num="{{index}}">
+    <view class="img-box" style="background: {{item.bk}}">
+      <van-icon class="iconfont" size="60rpx" class-prefix="icon" name="{{item.src}}" />
+    </view>
+    <view class="txt">{{item.txt}}</view>
+  </view>
+</view>
+<view class="big-box">
+  <view class="top">
+    <view class="name">
+      <view class="line"></view>
+      热门活动
+    </view>
+  </view>
+  <view class="box">
+    <view wx:for="{{activityData}}" wx:key="index" class="list" bind:tap="jumpActivityDetails" data-id="{{item.id}}">
+      <image src="{{globalData.URL+item.picture}}" class="img" mode="" />
+      <view class="right">
+        <view class="name el">{{item.name}}</view>
+        <view class="com">
+          <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="shijian" />
+          <view class="txt">{{item.time}}</view>
+        </view>
+        <view class="com">
+          <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="didian" />
+          <view class="txt">{{item.address}}</view>
+        </view>
+        <view class="bj">
+          <van-icon name="user-circle-o" />
+          <view class="txt">{{item.apply_count }}人报名</view>
+        </view>
+      </view>
+    </view>
+  </view>
+  <van-empty wx:if="{{activityData.length==0}}" description="暂无活动" />
+</view>
+<van-popup show="{{ showRecommend }}" round custom-style="overflow-y:initial">
+  <view class="recommend-popup">
+    <view class="title">活动推荐</view>
+    <view class="list-box">
+      <view class="list" wx:for="{{recommendData}}" wx:key="index">
+        <image src="{{globalData.URL+item.picture}}" mode="aspectFill" class="pic" />
+        <view class="name-btn">
+          <view class="name el">{{item.name}}</view>
+          <view class="btn" bind:tap="jumpActivityDetails" data-id="{{item.id}}">查看详情</view>
+        </view>
+      </view>
+    </view>
+    <view class="close" bind:tap="onClose">
+      <van-icon name="cross" size="30rpx" />
+    </view>
+    <view class="no-tip" bind:tap="onCloseForever">不再提示</view>
+  </view>
+</van-popup>

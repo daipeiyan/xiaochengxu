@@ -1,0 +1,61 @@
+<view class="box">
+  <view class="inp-box">
+    <view class="com">
+      <van-field name="username" readonly disabled model:value="{{ userInfo.username }}" label="用户名" title-width="100rpx" input-align="right" border="{{ true }}" />
+    </view>
+    <view class="com">
+      <van-field name="name" readonly disabled model:value="{{ userInfo.name }}" label="姓名" title-width="100rpx" input-align="right" border="{{ true }}" />
+    </view>
+    <view class="com">
+      <van-field name="age" readonly disabled model:value="{{ userInfo.age }}" label="年龄" title-width="100rpx" input-align="right" border="{{ true }}" />
+    </view>
+    <view class="com">
+      <van-field name="department" readonly disabled model:value="{{ userInfo.gender }}" label="性别" title-width="100rpx" input-align="right" border="{{ true }}" />
+    </view>
+    <view class="com">
+      <van-field readonly label="头像" use-button-slot center title-width="100rpx" placeholder="" border="{{ true }}">
+        <van-uploader slot="button" class="avatar" max-count="1" file-list="{{ fileList }}" bind:delete="del" bind:after-read="afterRead"></van-uploader>
+      </van-field>
+    </view>
+    <view class="com">
+      <van-field name="password" model:value="{{ nickname }}" label="昵称" title-width="100rpx" input-align="right" border="{{ true }}" />
+    </view>
+    <view class="com">
+      <van-field readonly label="首页显示推荐活动弹窗" use-button-slot center title-width="300rpx" placeholder="" border="{{ true }}">
+        <van-checkbox slot="button" value="{{ is_recommend }}" bind:change="onChange" checked-color="#3AA6B9"></van-checkbox>
+      </van-field>
+    </view>
+    <view class="com" bind:tap="onOpenPassword">
+      <van-field name="password" readonly value="修改密码" label="密码" title-width="100rpx" input-align="right" is-link border="{{ true }}" />
+    </view>
+  </view>
+  <van-button custom-class="btn" bind:tap="submit">
+    保存
+  </van-button>
+</view>
+
+<van-popup show="{{ showPassword }}" bind:close="onClose" round>
+  <view class="password-box">
+    <view class="title">修改密码</view>
+    <van-field name="password" model:value="{{ password }}" placeholder="请输入密码" label="密码" title-width="120rpx" input-align="right" border="{{ true }}" type="{{passwordType}}">
+      <view slot="right-icon" bind:tap="onChangeType" data-index="1">
+        <van-icon wx:if="{{passwordType=='text'}}" name="eye-o" />
+        <van-icon wx:else name="closed-eye" />
+      </view>
+    </van-field>
+    <van-field name="password" model:value="{{ confirmPassword }}" placeholder="请输入密码" label="确认密码" title-width="120rpx" input-align="right" border="{{ true }}" type="{{confirmPasswordType}}">
+      <view slot="right-icon" bind:tap="onChangeType" data-index="2">
+        <van-icon wx:if="{{confirmPasswordType=='text'}}" name="eye-o" />
+        <van-icon wx:else name="closed-eye" />
+      </view>
+    </van-field>
+    <view class="btns">
+      <van-button custom-class="btn" bind:tap="onClose" round block size="small">
+        取消
+      </van-button>
+      <van-button custom-class="btn" bind:tap="onConfirm" round block color="#3AA6B9" size="small">
+        确认
+      </van-button>
+    </view>
+  </view>
+</van-popup>

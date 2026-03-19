@@ -1,0 +1,96 @@
+<block wx:for="{{activityData}}" wx:key="index">
+  <image src="{{globalData.URL+item.picture}}" class="img" mode="aspectFill" />
+  <view class="box">
+    <view class="top-box">
+      <view class="name">{{item.name}}</view>
+      <view class="introduce">{{item.introduce}}</view>
+      <view class="num">
+        <view class="txt1">截止时间：<text style="color: red;">{{item.deadline}}</text></view>
+        <view class="txt1">剩余名额：<text class="txt">{{item.number-item.apply_count}}人</text></view>
+        <view class="txt2">
+          <van-icon name="user-circle-o" size="34rpx" />
+          <view class="txt3">{{item.apply_count}}人报名</view>
+        </view>
+      </view>
+      <van-tag wx:if="{{!item.is_deadline}}" custom-class="tags" type="success">报名进行中</van-tag>
+      <van-tag wx:else custom-class="tags" type="danger">停止报名</van-tag>
+    </view>
+    <view class="big-box">
+      <view class="top">
+        <view class="name">
+          <view class="line"></view>
+          时间地点
+        </view>
+      </view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="shijian" />
+        <view class="txt">{{item.time}}</view>
+      </view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="didian" />
+        <view class="txt">{{item.address}}</view>
+      </view>
+
+    </view>
+    <view class="big-box">
+      <view class="top">
+        <view class="name">
+          <view class="line"></view>
+          活动对象
+        </view>
+      </view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="development-object" />
+        <view class="txt">{{item.object}}</view>
+      </view>
+    </view>
+    <view class="big-box">
+      <view class="top">
+        <view class="name">
+          <view class="line"></view>
+          举办方
+        </view>
+      </view>
+      <view class="com">
+        <van-icon class="iconfont" size="30rpx" class-prefix="icon" name="organization_completion" />
+        <view class="txt">{{item.organizer}}</view>
+      </view>
+    </view>
+    <view class="big-box">
+      <view class="top">
+        <view class="name">
+          <view class="line"></view>
+          <van-button custom-class="btn1" type="primary" size="mini" bind:tap="showPopup">查看活动详情</van-button>
+        </view>
+      </view>
+    </view>
+    <van-button wx:if="{{singUp}}" custom-class="btn" disabled="{{true}}">已报名</van-button>
+    <van-button wx:else custom-class="btn" disabled="{{item.is_deadline||item.number-item.apply_count<=0}}" bind:tap="joinActivity">报名</van-button>
+    <comment-list activityId="{{item.id}}"></comment-list>
+  </view>
+
+  <!-- 活动详情弹窗 -->
+  <van-popup show="{{ show }}" position="bottom" custom-style="height: 70%;" round closeable bind:close="onClose">
+    <view style="padding: 20rpx;padding-top: 50rpx;">
+      <rich-text nodes="{{item.details}}"></rich-text>
+    </view>
+  </van-popup>
+
+  <!-- 活动报名弹窗 -->
+  <van-popup show="{{ showApply }}" position="bottom" custom-style="height: 70%;" round closeable bind:close="onCloseApply">
+    <view style="padding: 20rpx;padding-top: 50rpx;" class="information-box">
+      <view class="title">请填写报名信息</view>
+      <view class="list" wx:for="{{informationArr}}" wx:key="index">
+        <view class="top">
+          <view class="name">
+            <view class="line"></view>
+            {{item.title}}
+          </view>
+        </view>
+        <van-field wx:if="{{item.type==1}}" value="{{ item.value }}" bind:change="onFieldChange" custom-class="inp" type="textarea" placeholder="请输入" autosize border="{{ false }}" data-item-index="{{index}}" />
+        <van-uploader wx:else file-list="{{ item.value }}" bind:after-read="afterRead" bind:delete="delete" multiple="{{ true }}" max-count="3" data-item-index="{{index}}" />
+      </view>
+      <van-button custom-class="btn" bind:tap="handleAdd">报名</van-button>
+    </view>
+  </van-popup>
+</block>

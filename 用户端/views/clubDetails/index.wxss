@@ -1,0 +1,72 @@
+.top-box {
+  margin: 20rpx;
+  display: flex;
+  gap: 10rpx;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 10rpx;
+  padding: 20rpx;
+  position: relative;
+  overflow: hidden;
+}
+.top-box .img {
+  width: 120rpx;
+  height: 120rpx;
+}
+.top-box .right .name {
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 4rpx;
+}
+.top-box .right .college {
+  font-size: 28rpx;
+}
+.top-box .bj {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  font-size: 20rpx;
+  color: #fff;
+  padding: 8rpx 20rpx;
+  border-top-left-radius: 10rpx;
+  background-image: linear-gradient(#88c9d5, #3cba92 100%);
+}
+.big-box {
+  background-color: #fff;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  margin: 20rpx;
+}
+.big-box .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.big-box .top .name {
+  font-weight: 700;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  gap: 15rpx;
+}
+.big-box .top .name .line {
+  border-radius: 10rpx;
+  width: 10rpx;
+  height: 44rpx;
+  background: linear-gradient(#6DC5D1, #3AA6B9) no-repeat;
+}
+.big-box .top .btn {
+  padding: 0 20rpx;
+  border-radius: 10rpx;
+}
+.big-box .content {
+  margin-top: 20rpx;
+  overflow: auto;
+}
+[alt] {
+  width: 100%;
+}

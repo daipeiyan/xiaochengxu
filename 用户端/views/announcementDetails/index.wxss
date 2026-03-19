@@ -1,0 +1,24 @@
+page {
+  background: #fff;
+}
+.box {
+  margin: 20rpx;
+}
+.box .name {
+  font-size: 32rpx;
+  font-weight: 700;
+  text-align: center;
+}
+.box .date {
+  font-size: 26rpx;
+  color: #3e3e3e;
+  text-align: center;
+  margin: 20rpx 0;
+}
+.box .line {
+  border-bottom: 1px solid #dfe1e7;
+}
+.box .content {
+  font-size: 28rpx;
+  margin-top: 20rpx;
+}

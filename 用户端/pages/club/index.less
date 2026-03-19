@@ -1,0 +1,41 @@
+.box {
+  display: flex;
+  gap: 20rpx;
+  margin: 20rpx;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  .list {
+    width: 340rpx;
+    height: 150rpx;
+    background-color: #fff;
+    border-radius: 10rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20rpx;
+    position: relative;
+    margin-top: 20rpx;
+    border-radius: 10rpx;
+    background: rgba( 255, 255, 255, 0.25 );
+    box-shadow: 0 6rpx 10rpx 0 rgba(176, 179, 218, 0.37);
+    backdrop-filter: blur( 20rpx );
+    -webkit-backdrop-filter: blur( 20rpx );
+    border-radius: 20rpx;
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    .img{
+      width: 100rpx;
+      height: 100rpx;
+      border-radius: 50%;
+      position: absolute;
+      left: 0;
+      top: -30rpx;
+    }
+    .name{
+      font-size: 28rpx;
+      font-weight: 700;
+      text-align: center;
+      width:150rpx;
+    }
+  }
+}

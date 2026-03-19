@@ -1,0 +1,48 @@
+.box {
+  margin: 20rpx;
+}
+.box .inp-box .com {
+  width: 100%;
+  margin-bottom: 24rpx;
+  border-radius: 10rpx;
+  overflow: hidden;
+}
+.box .inp-box .com .van-cell__title {
+  flex: none !important;
+}
+.box .inp-box .com .van-cell__value {
+  flex: 2 !important;
+}
+.box .btn {
+  margin-top: 100rpx;
+  height: 80rpx;
+  background: linear-gradient(90deg, #3AA6B9 0%, #6DC5D1 100%);
+  border-radius: 16rpx;
+  border: none;
+  width: 100%;
+  color: #fff;
+  font-size: 32rpx;
+}
+.van-uploader__preview-image,
+.van-uploader__upload {
+  width: 100rpx !important;
+  height: 100rpx !important;
+  border-radius: 50%;
+}
+.password-box {
+  width: 620rpx;
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+.password-box .title {
+  font-weight: bold;
+  font-size: 30rpx;
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+.password-box .btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20rpx;
+  margin-top: 30rpx;
+}

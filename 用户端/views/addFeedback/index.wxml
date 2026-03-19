@@ -1,0 +1,16 @@
+<view class="box">
+  <view class="list">
+    <view class="top">
+      <view class="name">
+        <view class="line"></view>
+        内容
+      </view>
+    </view>
+    <van-field model:value="{{ content }}" custom-class="inp" type="textarea" placeholder="输入你的反馈" autosize border="{{ false }}" />
+  </view>
+</view>
+<view class="bottom">
+  <van-button round type="info" block custom-class="btn" bind:click="submit" size="small" loading="{{loading}}">
+    提交
+  </van-button>
+</view>
