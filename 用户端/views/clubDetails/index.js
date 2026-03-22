@@ -9,6 +9,18 @@ Page({
     contentHeight: 200,
     status: 0
   },
+
+
+  goToDeptSearch() {
+    const club = this.data.clubData[0];
+    if (!club) {
+      wx.showToast({ title: '社团数据未加载', icon: 'error' });
+      return;
+    }
+    wx.navigateTo({
+      url: `/views/search/index?club_id=${club.id}&&club_name=${club.name}`
+    });
+  },
   // 获取数据
   async getList(id) {
     wx.showLoading();
@@ -43,6 +55,7 @@ Page({
     })
   },
   onLoad(options) {
+    // console.log('详情��� options:', options);
     const that = this;
     this.getList(options.id);
     wx.getSystemInfo({

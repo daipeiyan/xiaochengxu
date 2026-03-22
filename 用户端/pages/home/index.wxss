@@ -217,3 +217,7 @@ page {
   transform: translateX(-50%);
   bottom: -50rpx;
 }
+/* 修改铃铛图标颜色 */
+.nav-box .list .img-box .van-icon {
+    color: #ff6b6b;
+  }

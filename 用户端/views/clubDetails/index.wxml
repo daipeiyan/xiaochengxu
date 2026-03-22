@@ -11,14 +11,18 @@
   </view>
   <view class="big-box">
     <view class="top">
-      <view class="name">
-        <view class="line"></view>
-        社团介绍
-      </view>
-      <van-button wx:if="{{status==1}}" custom-class="btn" type="primary" round size="mini">已申请审核中</van-button>
-      <van-button wx:if="{{status==2}}" custom-class="btn" type="primary" round size="mini">已加入该社团</van-button>
-      <van-button wx:if="{{status==0||status==3}}" custom-class="btn" type="primary" round size="mini" bind:tap="handAdd">申请加入社团</van-button>
-    </view>
+  <view class="name">
+    <view class="line"></view>
+    部门介绍
+  </view>
+  <!-- “查看该部门所有活动”按钮，和“申请加入部门”按钮一样mini且对齐 -->
+  <van-button custom-class="btn" type="primary" round size="mini" bind:tap="goToDeptSearch" >
+    活动集
+  </van-button>
+  <van-button wx:if="{{status==1}}" custom-class="btn" type="primary" round size="mini" >已申请审核中</van-button>
+  <van-button wx:if="{{status==2}}" custom-class="btn" type="primary" round size="mini">已加入该部门</van-button>
+  <van-button wx:if="{{status==0||status==3}}" custom-class="btn" type="primary" round size="mini" bind:tap="handAdd" >申请加入部门</van-button>
+</view>
     <view class="content" style="height: {{contentHeight}}px;">
       <rich-text nodes="{{item.introduce}}"></rich-text>
     </view>

@@ -11,4 +11,4 @@
     <view class="name">{{item.name}}</view>
   </view>
 </view>
-<van-empty wx:if="{{clubData.length==0}}" description="暂无社团" />
+<van-empty wx:if="{{clubData.length==0}}" description="暂无部门" />

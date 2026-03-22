@@ -19,8 +19,8 @@ Page({
   jumpClubDetails(e) {
     let { id, club_name } = e.currentTarget.dataset;
     wx.navigateTo({
-      url: '/views/search/index' + '?club_id=' + id + '&&club_name=' + club_name,
-    });
+        url: '/views/clubDetails/index?id=' + id + '&&club_name=' + club_name,
+      });
   },
   onLoad() {
     this.getList();

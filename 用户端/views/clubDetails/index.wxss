@@ -35,6 +35,7 @@
   border-top-left-radius: 10rpx;
   background-image: linear-gradient(#88c9d5, #3cba92 100%);
 }
+
 .big-box {
   background-color: #fff;
   padding: 20rpx;
@@ -62,11 +63,15 @@
 .big-box .top .btn {
   padding: 0 20rpx;
   border-radius: 10rpx;
+    font-size: 28rpx;   /* 根据设计需求调整，rpx 会自动适配不同屏幕 */
 }
 .big-box .content {
   margin-top: 20rpx;
   overflow: auto;
 }
+.nav-box .list .img-box .van-icon {
+    color: #ff6b6b;
+  }
 [alt] {
   width: 100%;
 }
